@@ -22,7 +22,7 @@
 >
 > **First run on preview**, recorded on 6 October: registry `663c23414094c13a26ca98f476923a1d8b32bd631b9a83e3a3ad2a91df7d1c1e` ([run](docs/evidence/preview-run.md)). Midnight has since reset the preview network, so that registry no longer exists and `npm run verify:onchain` reports the reset instead of checking it. CI re-checks the Preprod registry on every push and daily. Repeat the whole run on a funded test wallet with `npm run evidence` (preview) or `npm run evidence -- preprod`.
 
-**Demo video:** [youtu.be/icJiG_0mlUI](https://youtu.be/icJiG_0mlUI) · **Pitch deck:** [Wave 2, 16 slides, PDF](docs/amana-deck.pdf)
+**Demo video:** [youtu.be/icJiG_0mlUI](https://youtu.be/icJiG_0mlUI) · **Pitch deck:** [Wave 3, 19 slides, PDF](docs/amana-deck.pdf)
 
 **Try it with no wallet:** [amana-rust.vercel.app/#try](https://amana-rust.vercel.app/#try). The compiled contract runs in your browser: a borrower clears a lender's question without revealing her records, and six attempts to cheat are refused by the contract's own asserts. No zero-knowledge proof is built and nothing is sent to a network there; the run with real proofs is the Preprod one above.
 
