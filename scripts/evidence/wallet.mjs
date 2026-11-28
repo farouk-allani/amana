@@ -46,9 +46,9 @@ export const networks = {
   },
   // Preprod's indexer is hosted by Blockfrost. The project id is a credential,
   // so it comes from the environment and `publicIndexer` is the form recorded
-  // in the published evidence. The node is Midnight's own public RPC: wallet
-  // SDK 2 follows the chain's protocol version over a node subscription, which
-  // Blockfrost's RPC WebSocket drops.
+  // in the published evidence. The node is Blockfrost's too: Midnight's own
+  // Preprod RPC was decommissioned in November 2026 (it answers 410).
+  // AMANA_PREPROD_NODE points the wallet at another node.
   get preprod() {
     const id = process.env.BLOCKFROST_PREPROD_PROJECT_ID;
     if (!id) throw new Error('Set BLOCKFROST_PREPROD_PROJECT_ID to the id of a Blockfrost "Midnight Preprod" project.');
@@ -58,7 +58,7 @@ export const networks = {
       indexer: `https://midnight-preprod.blockfrost.io/api/v0?project_id=${id}`,
       indexerWS: `wss://midnight-preprod.blockfrost.io/api/v0/ws?project_id=${id}`,
       publicIndexer: 'https://midnight-preprod.blockfrost.io/api/v0',
-      node: process.env.AMANA_PREPROD_NODE ?? 'wss://rpc.preprod.midnight.network',
+      node: process.env.AMANA_PREPROD_NODE ?? `wss://rpc.midnight-preprod.blockfrost.io?project_id=${id}`,
       proofServer: process.env.AMANA_PROOF_SERVER ?? 'http://127.0.0.1:6300',
       faucet: 'https://midnight-tmnight-preprod.nethermind.dev/',
       explorer: 'https://preprod.midnightexplorer.com',
