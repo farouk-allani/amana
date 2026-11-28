@@ -1,49 +1,9 @@
 {
   "network": "preprod",
-  "contract": "1da3be974772f4c2c0adc93bda3caa37a04a31cdaa4bdd670b0b928709ef0f28",
-  "wallet": {
-    "type": "addr",
-    "network": "preprod",
-    "data": {
-      "type": "Buffer",
-      "data": [
-        46,
-        107,
-        46,
-        93,
-        6,
-        26,
-        59,
-        196,
-        175,
-        187,
-        113,
-        220,
-        20,
-        191,
-        222,
-        205,
-        75,
-        6,
-        27,
-        227,
-        74,
-        88,
-        152,
-        39,
-        64,
-        75,
-        202,
-        145,
-        87,
-        107,
-        196,
-        95
-      ]
-    }
-  },
-  "started": "2026-10-18T15-53-45-490Z",
-  "finished": "2026-10-18T16:03:55.915Z",
+  "contract": "cfcf4817d0f3996332be23dea75574093063db341170ffa7c8954da676a65681",
+  "wallet": "mn_addr_preprod19e4juhgxrgauftamw8wpf077e49svxlrffvfsf6qf09fz4mtc30sr45xxg",
+  "started": "2026-11-28T20-05-55-431Z",
+  "finished": "2026-11-28T20:12:08.512Z",
   "proofServer": "http://127.0.0.1:6300",
   "steps": [
     {
@@ -51,21 +11,21 @@
       "action": "Deploy a protocol 3 registry",
       "circuit": "deploy",
       "outcome": "transaction",
-      "seconds": 28
+      "seconds": 21
     },
     {
       "actor": "Operator",
       "action": "Activate the registry with the key committed at deployment",
       "circuit": "claimAuthority",
       "outcome": "transaction",
-      "seconds": 30
+      "seconds": 25
     },
     {
       "actor": "Operator",
       "action": "Admit institution A",
       "circuit": "registerLender",
       "outcome": "transaction",
-      "seconds": 27
+      "seconds": 22
     },
     {
       "actor": "Operator",
@@ -79,21 +39,21 @@
       "action": "Issue 8 on-time of 8 over 24 months to the borrower's A-pseudonym",
       "circuit": "issueAttestation",
       "outcome": "transaction",
-      "seconds": 29
+      "seconds": 22
     },
     {
       "actor": "Institution B",
       "action": "Issue 6 on-time of 7 over 24 months to the borrower's B-pseudonym",
       "circuit": "issueAttestation",
       "outcome": "transaction",
-      "seconds": 26
+      "seconds": 25
     },
     {
       "actor": "Verifier",
       "action": "Commit a check: at least 14 on-time repayments in 24 months",
       "circuit": "createCheck",
       "outcome": "transaction",
-      "seconds": 23
+      "seconds": 24
     },
     {
       "actor": "Outsider",
@@ -121,7 +81,7 @@
       "action": "Commit a stricter check: at least 15",
       "circuit": "createCheck",
       "outcome": "transaction",
-      "seconds": 29
+      "seconds": 24
     },
     {
       "actor": "Borrower",
@@ -135,7 +95,7 @@
       "action": "Withdraw institution B",
       "circuit": "removeLender",
       "outcome": "transaction",
-      "seconds": 25
+      "seconds": 23
     },
     {
       "actor": "Institution B",
@@ -156,14 +116,14 @@
       "action": "Void institution B's record",
       "circuit": "revokeOrphanedAttestation",
       "outcome": "transaction",
-      "seconds": 24
+      "seconds": 23
     },
     {
       "actor": "Verifier",
       "action": "Commit a fresh check at 14",
       "circuit": "createCheck",
       "outcome": "transaction",
-      "seconds": 24
+      "seconds": 23
     },
     {
       "actor": "Borrower",
@@ -177,14 +137,14 @@
       "action": "Offer the registry to a successor key",
       "circuit": "proposeAuthority",
       "outcome": "transaction",
-      "seconds": 23
+      "seconds": 24
     },
     {
       "actor": "Successor",
       "action": "Accept the registry",
       "circuit": "acceptAuthority",
       "outcome": "transaction",
-      "seconds": 29
+      "seconds": 24
     },
     {
       "actor": "Former operator",

@@ -1,35 +1,35 @@
 {
   "network": "preprod",
   "indexer": "https://midnight-preprod.blockfrost.io/api/v0",
-  "contract": "1da3be974772f4c2c0adc93bda3caa37a04a31cdaa4bdd670b0b928709ef0f28",
-  "recorded": "2026-10-18",
+  "contract": "cfcf4817d0f3996332be23dea75574093063db341170ffa7c8954da676a65681",
+  "recorded": "2026-11-28",
   "ledger": {
     "protocolVersion": 3,
-    "authority": "defae9e5ce7426cbf36eb7e665f07e5c6863761fc0d4b7144cc87764b25bf09a",
+    "authority": "eaddfb9f70b52e36017e6ecf8b49844356cdc0b6cff7f2e23c630d8a078dfc61",
     "lenders": [
-      "25d85ac03c6915399f7621bc619321091bb7b551b59b7e83f952c5ce4fbd1cdb"
+      "b964f1d4209a82e8b0350138eb90efddc59588367e3e740daa39fe59d6f58005"
     ],
     "issuers": {
-      "0": "25d85ac03c6915399f7621bc619321091bb7b551b59b7e83f952c5ce4fbd1cdb"
+      "0": "b964f1d4209a82e8b0350138eb90efddc59588367e3e740daa39fe59d6f58005"
     },
     "issuedCount": 2,
     "revokedCount": 1,
     "acceptedCount": 1
   },
   "transactions": [
-    { "kind": "deploy", "hash": "b8c7640bb2ffd488b5c17fe71c8aa473a6390d42ff36cd91f2c8792f56c7ed6f", "block": 3036868 },
-    { "kind": "call", "circuit": "claimAuthority", "hash": "5e80c59b4f58e12710ed0f94d74e6b4952ddb6f3b6d55adf24868fd9cf60120c", "block": 3036873 },
-    { "kind": "call", "circuit": "registerLender", "hash": "040c3b2a80fca1dc06d199479de8323f06926b9235e271cc45505ee065bbde82", "block": 3036878 },
-    { "kind": "call", "circuit": "registerLender", "hash": "ad8aeaf75ca7fa34d8ebda7c107d1f7499d4a7dd376b12b29f41cccead29d73c", "block": 3036882 },
-    { "kind": "call", "circuit": "issueAttestation", "hash": "9d471b515bc7fe6f8b772da68572608947fc685caf83d4bd3a8e93561ea469ea", "block": 3036886 },
-    { "kind": "call", "circuit": "issueAttestation", "hash": "0cef7934f7e88e245122f805520f21179efbc4657a4190959367e6556b6c6a0e", "block": 3036891 },
-    { "kind": "call", "circuit": "createCheck", "hash": "06430f33b909fa5360a4c7dda0b8e8d25efed120b107733440baae9672bfee92", "block": 3036895 },
-    { "kind": "call", "circuit": "proveCreditStanding", "hash": "f493653f6189afc6f3b91652fc6fbc97b93d882ce635f27bef89ca0535de8c6e", "block": 3036904 },
-    { "kind": "call", "circuit": "createCheck", "hash": "ba33040db732643d48c3845d017daced165ee65f27d8267534bada12c1568834", "block": 3036909 },
-    { "kind": "call", "circuit": "removeLender", "hash": "b228e43adb4a0dbe9f5872e9c56c809a6bf363ffc2c2fe719b3c350de9608f06", "block": 3036914 },
-    { "kind": "call", "circuit": "revokeOrphanedAttestation", "hash": "802900d37e03e025ee3bb99a1fc269bf949bc375d32e8e1cd0054953eb45bd87", "block": 3036918 },
-    { "kind": "call", "circuit": "createCheck", "hash": "293c6b2f353bf1c922594e3911fbdf0175e87a9404c0417220339698d4d33fc5", "block": 3036922 },
-    { "kind": "call", "circuit": "proposeAuthority", "hash": "07766c73486cd3688cc09d17bcbf80244b77e0f084ffc3a116e46b730b6b0270", "block": 3036926 },
-    { "kind": "call", "circuit": "acceptAuthority", "hash": "dd6d4631c4e32dff661712ed2c219f99ec353bf089ad9c0c1bc163317b738ec2", "block": 3036930 }
+    { "kind": "deploy", "hash": "dee3a32080437ffe32fa76817562e3a91d26f006daa6c939361dd7c69b257e2f", "block": 3620345 },
+    { "kind": "call", "circuit": "claimAuthority", "hash": "7f24d0b26d747d897f7b16cba15297e5040d4a4099420a91567a06b604749f0c", "block": 3620349 },
+    { "kind": "call", "circuit": "registerLender", "hash": "bdf8f0dbc68a09400d53a615e55480ff7ca4d04edae8da163ffef0dc191e6999", "block": 3620353 },
+    { "kind": "call", "circuit": "registerLender", "hash": "14f73a9caceedc64a9ce80f74a24b8431c0bcdd5e4c8b14330df82a25cd67033", "block": 3620356 },
+    { "kind": "call", "circuit": "issueAttestation", "hash": "a2accd15658f5d32f119582718cac3e4a54319f6c3347e94062d479e91abd301", "block": 3620360 },
+    { "kind": "call", "circuit": "issueAttestation", "hash": "67d8281bb0e6cdb6d3326b0a8c02a6c6c72bafd32bd265ee7701255215a3b727", "block": 3620364 },
+    { "kind": "call", "circuit": "createCheck", "hash": "8152183f15640f5884d5b2ac3246ca9e81b3b8e3dc9369214aa188120cbf2119", "block": 3620368 },
+    { "kind": "call", "circuit": "proveCreditStanding", "hash": "e29cc91c2a09efb46a81f11f0ab32e13318c9c2b35295008c63bdfb83e8dd8c0", "block": 3620378 },
+    { "kind": "call", "circuit": "createCheck", "hash": "36428be8551a2f46fe7726ee6936ae27c508dae36c32d72b93d26a7d003d1815", "block": 3620382 },
+    { "kind": "call", "circuit": "removeLender", "hash": "b0d13fc0d6c29270e38a0e8685131f297a71a14a3142615ca096256e95faa74f", "block": 3620386 },
+    { "kind": "call", "circuit": "revokeOrphanedAttestation", "hash": "cba3fd2837f4a96e8879493193233296605bc11c2e439c9e70a2459cf8dfd184", "block": 3620390 },
+    { "kind": "call", "circuit": "createCheck", "hash": "dd25a90d65aff15d0b9509bf045422ae664ac7f130d759bc73f925c6e85e6862", "block": 3620394 },
+    { "kind": "call", "circuit": "proposeAuthority", "hash": "067f4ed029e2fa89e878ba7eb3a8d04d0c886883f93046f42eec4930b7b2c6a1", "block": 3620398 },
+    { "kind": "call", "circuit": "acceptAuthority", "hash": "aabc128a8b15822a31bfb8e1fbb309a3d6123703bdc3d880118cc5d8f83ccb02", "block": 3620402 }
   ]
 }
